@@ -1,7 +1,7 @@
 package ru.tester;
 
 public class Line {
-    public  final Dot startDot;
+    public final Dot startDot;
     public final Dot endDot;
 
     public Line(Dot startDot, Dot endDot) {
