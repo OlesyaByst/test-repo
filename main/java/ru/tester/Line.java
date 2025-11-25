@@ -1,6 +1,6 @@
 package ru.tester;
 
-public class Line {
+public class Line implements Measurable{
     public final Dot startDot;
     public final Dot endDot;
 
@@ -10,14 +10,13 @@ public class Line {
     }
 
     public String toString() {
-        return "{"+ startDot + endDot+";";
+        return "{" + startDot + endDot + ";";
     }
 
-    public double getLength () {
-        double deltaX= endDot.x-startDot.x;
-        double deltaY= endDot.y-startDot.y;
-        double length= Math.sqrt(deltaX*deltaX + deltaY*deltaY);
+    public double getLength() {
+        double deltaX = endDot.x - startDot.x;
+        double deltaY = endDot.y - startDot.y;
+        double length = Math.sqrt(deltaX * deltaX + deltaY * deltaY);
         return Math.sqrt(length);
     }
 }
-
