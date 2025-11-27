@@ -1,6 +1,6 @@
 package ru.tester;
 
-public class Line implements Measurable{
+public class Line implements Measurable {
     public final Dot startDot;
     public final Dot endDot;
 

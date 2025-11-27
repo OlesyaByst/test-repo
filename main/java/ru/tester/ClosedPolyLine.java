@@ -3,7 +3,7 @@ package ru.tester;
 import java.util.List;
 
 public class ClosedPolyLine extends PolyLine { //замыкаем кривую линию
-    public ClosedPolyLine(List<Dot>dots) {
+    public ClosedPolyLine(List<Dot> dots) {
         super(dots);
     }
 

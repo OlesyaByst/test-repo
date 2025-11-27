@@ -3,7 +3,7 @@ package ru.tester;
 import java.util.ArrayList;
 import java.util.List;
 
-public class PolyLine  implements Measurable {
+public class PolyLine implements Measurable {
     public List<Dot> dots;
 
     public PolyLine() {

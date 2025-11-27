@@ -6,6 +6,7 @@ public class Main {
     public static void printObject(Measurable measurableObject) {
         System.out.println(measurableObject.getLength());
     }
+
     public static void main(String[] args) {
         Dot dot1 = new Dot(1, 3);
         Dot dot2 = new Dot(1, 3);
